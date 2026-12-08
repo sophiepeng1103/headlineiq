@@ -1,0 +1,56 @@
+{
+  "repository": "https://github.com/am12523/headlineiq",
+  "commit": "ae9892f7b1a02432081fa832fddb0cb4bc7ae539",
+  "files": [
+    {
+      "path": "src/predict.py",
+      "sha256": "fed43d7bcd48842b3c1efb3f0731465d59d901f34627968019541c31511f78f2",
+      "bytes": 5586
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "1153d1c2d31ca699a5ec3367777c2c6307950e8f23d9ca015bd53608d2d08e7d",
+      "bytes": 2252
+    },
+    {
+      "path": "src/config.py",
+      "sha256": "cc4475ccbd1022015bbc6d63e05702e7fff1503eecc700249ccaebfcf9b787c9",
+      "bytes": 955
+    },
+    {
+      "path": "src/calibration.py",
+      "sha256": "9b8a461a8e1272230223ac221ab3962ec1faac1f2f23337573ab3e13b74a5416",
+      "bytes": 1095
+    },
+    {
+      "path": "models/tfidf_ridge.joblib",
+      "sha256": "00ca121fc7259496979c66203aefd8f5174472aa4580dbddf0f39e9e90029435",
+      "bytes": 2149241
+    },
+    {
+      "path": "models/calibration_tfidf_ridge.joblib",
+      "sha256": "4e7006610236b646638edfac246b95adca08bde0b003cd80dcf3703194221691",
+      "bytes": 959
+    },
+    {
+      "path": "data/cleaned/headline_arms.csv",
+      "sha256": "4a03d3b49702ad2567d7dc9689aac1aca6d8febd4cfa10148f2c83b69ac6a5d5",
+      "bytes": 25412287
+    },
+    {
+      "path": "README.md",
+      "sha256": "b33ae2d824fd3d2827d42f682cac827fe091aca19f7b8b0972236fd1cb44c394",
+      "bytes": 2665
+    },
+    {
+      "path": "CLEANING.md",
+      "sha256": "097ba1dc3241c5ddb1c93c2b9b439eca7be07d75158a6640fa12807d15ed095a",
+      "bytes": 6303
+    },
+    {
+      "path": "models/README.md",
+      "sha256": "111b3dae2fc35c01396bad5c9387ca2148df8a8ac105cdcb432afc9b2b0fb14a",
+      "bytes": 1872
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "repository": "https://github.com/am12523/headlineiq",
+  "commit": "ebed75b7e7c0f62361f5da70f7fb3c2042127699",
+  "files": [
+    {
+      "path": "decision_analysis/README.md",
+      "bytes": 3532,
+      "sha256": "7b1d22bfb15147e4c5742d1df8cf72c35cdd96b3fb7549be0ab5e038a996f250"
+    },
+    {
+      "path": "decision_analysis/inputs.py",
+      "bytes": 3236,
+      "sha256": "7a06db5e574d521d5765de1f5aea9896f3964e382eec7a8f7f60cc5c20a88e97"
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/chosen_rules.csv",
+      "bytes": 71,
+      "sha256": "bb099e53bbdfdbcc595cc4638905c92fa15998885cdd9abb1cbc990aa5d34f31"
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/comparisons.csv",
+      "bytes": 1991,
+      "sha256": "2647f2f40241bb9957cc7e976e3280cc5a0db59f3c23ca5fbd88ac04ba534beb"
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/policy_results.csv",
+      "bytes": 9591,
+      "sha256": "e0563d5ec2ff3a7b1d4dcb4b134a14a22006f1068ec3d246faa71dbd1b5c8c85"
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/scenarios.csv",
+      "bytes": 349,
+      "sha256": "90c6cdada940cf5ac0b4879bbc3f5bfa29461f81595250bce97bb3c20fceacce"
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/threshold_search.csv",
+      "bytes": 5594,
+      "sha256": "1b89cd9adf7db2ae1fd1810b7d30fe3f8d381e9e0ef24840d1df18ba8e8ad6b5"
+    },
+    {
+      "path": "decision_analysis/policy.py",
+      "bytes": 4653,
+      "sha256": "331b304193a79b974558829d90cc61958f1b7b54b1e15d247134d09e8a907c78"
+    },
+    {
+      "path": "decision_analysis/run_analysis.py",
+      "bytes": 5303,
+      "sha256": "e3f2f970d541847c4ef3a85510be6f9235e287dbf6f9d2a4d2b9d632c1536623"
+    },
+    {
+      "path": "decision_analysis/written_report.ipynb",
+      "bytes": 14124,
+      "sha256": "77aa02e7a0607743a91b626119d2534d7abcf4b380aac3c6f49a9270c882244b"
+    },
+    {
+      "path": "data/cleaned/pairs.csv",
+      "bytes": 48470117,
+      "sha256": "aabba534bb688595625b2694ca791ec665243bcf844d5e42b4c6e6c8cea5490f"
+    },
+    {
+      "path": "results/pwin_distilbert.csv",
+      "bytes": 1749435,
+      "sha256": "2d2f716e0ee275761537564941fc2f704e0526307f67fe32cfc964dc165540c8"
+    },
+    {
+      "path": "results/pwin_tfidf_ridge.csv",
+      "bytes": 1821827,
+      "sha256": "652d5602d029781a661576686f635ad3e38c8a1488918e3ab1c6c617fbf2c08a"
+    },
+    {
+      "path": "results/scores_distilbert.csv",
+      "bytes": 1812538,
+      "sha256": "6717643c31d5f82d92e6443f9d2435de3f0ad7e7da86b2979f34438c308847f0"
+    },
+    {
+      "path": "results/scores_tfidf_ridge.csv",
+      "bytes": 2284866,
+      "sha256": "36ce6e9cab9cd5cbf4fcc6239ef4a54237c94c92e2f88c87b1d0797c1c880240"
+    },
+    {
+      "path": "models/calibration_distilbert.joblib",
+      "bytes": 975,
+      "sha256": "5f2653c19c402bd67753d01a1a7af6bbf07196f90752ee5c3bf1b195a89e0be5"
+    }
+  ]
+}

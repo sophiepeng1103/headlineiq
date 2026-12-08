@@ -1,0 +1,111 @@
+{
+  "repository": "https://github.com/am12523/headlineiq",
+  "commit": "ebed75b7e7c0f62361f5da70f7fb3c2042127699",
+  "files": [
+    {
+      "path": "src/predict.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "src/features.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "src/config.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "src/calibration.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "models/tfidf_ridge.joblib",
+      "matches_current_main": true
+    },
+    {
+      "path": "models/calibration_tfidf_ridge.joblib",
+      "matches_current_main": true
+    },
+    {
+      "path": "data/cleaned/headline_arms.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "README.md",
+      "matches_current_main": true
+    },
+    {
+      "path": "CLEANING.md",
+      "matches_current_main": true
+    },
+    {
+      "path": "models/README.md",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/README.md",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/inputs.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/chosen_rules.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/comparisons.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/policy_results.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/scenarios.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/outputs/validation_holdout/threshold_search.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/policy.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/run_analysis.py",
+      "matches_current_main": true
+    },
+    {
+      "path": "decision_analysis/written_report.ipynb",
+      "matches_current_main": true
+    },
+    {
+      "path": "data/cleaned/pairs.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "results/pwin_distilbert.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "results/pwin_tfidf_ridge.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "results/scores_distilbert.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "results/scores_tfidf_ridge.csv",
+      "matches_current_main": true
+    },
+    {
+      "path": "models/calibration_distilbert.joblib",
+      "matches_current_main": true
+    }
+  ],
+  "tree_sha": "ebed75b7e7c0f62361f5da70f7fb3c2042127699"
+}

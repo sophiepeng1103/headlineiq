@@ -1,0 +1,64 @@
+:root { --red:#CC0000; --ink:#151515; --line:#DEDEDE; }
+html, body, [class*="css"], .stApp { font-family:Arial,Helvetica,sans-serif; color:var(--ink); }
+.stApp { background:#FFFFFF; }
+.stAppHeader { background:rgba(255,255,255,.94); }
+.block-container { max-width:1440px; padding:2.1rem 3rem 2rem; }
+.masthead { display:flex; align-items:center; justify-content:space-between; border-bottom:4px solid var(--ink); padding:0 0 13px; margin:0 0 25px; }
+.brand { font-size:36px; font-weight:900; letter-spacing:-1.5px; line-height:1; }
+.brand span { color:var(--red); }
+.edition { font-size:11px; font-weight:700; letter-spacing:1.5px; }
+h1 { font-size:2rem!important; line-height:1.13!important; letter-spacing:-.7px!important; font-weight:800!important; padding-top:0!important; }
+h2 { font-size:1.55rem!important; line-height:1.18!important; letter-spacing:-.4px!important; font-weight:750!important; }
+h3 { font-size:1.25rem!important; line-height:1.25!important; font-weight:750!important; }
+h1,h2,h3,.brand { font-family:Arial,Helvetica,sans-serif!important; }
+p { line-height:1.5; }
+[data-testid="stCaptionContainer"] { color:#626262; font-size:.82rem; line-height:1.45; }
+[data-testid="stTabs"] [data-baseweb="tab-list"] { gap:28px; border-bottom:1px solid var(--line); padding-bottom:0; margin-bottom:25px; }
+[data-testid="stTabs"] [data-baseweb="tab"] { border-radius:0; padding:8px 0 12px; font-weight:700; }
+[data-testid="stTabs"] [aria-selected="true"] { color:var(--red)!important; }
+[data-baseweb="tab-highlight"] { background-color:var(--red); height:3px; }
+[data-testid="stTextArea"] textarea, [data-testid="stSelectbox"] [data-baseweb="select"]>div,
+[data-testid="stNumberInput"] input { border-radius:2px!important; background:#FFFFFF!important; }
+[data-testid="stTextArea"] textarea { font-family:Georgia,serif; font-size:18px; line-height:1.45; }
+[data-testid="stNumberInput"] input, [data-testid="stMetricValue"], [data-testid="stMetricDelta"],
+[data-testid="stSliderTickBarMin"], [data-testid="stSliderTickBarMax"] { font-family:HeadlineNumbers,"Arial Rounded MT Bold",sans-serif!important; font-variant-numeric:tabular-nums; }
+[data-testid="stMetricValue"] { font-weight:800; letter-spacing:-1.3px; }
+[data-testid="stMetric"] { border-top:3px solid var(--ink); padding:14px 0; }
+[data-testid="stMetricLabel"] { font-size:.83rem; }
+.stButton button, .stDownloadButton button, [data-testid="stFormSubmitButton"] button { border-radius:2px; font-weight:700; }
+button[kind="primary"], button[kind="primaryFormSubmit"] { background:var(--red); border-color:var(--red); color:white; }
+[data-testid="stExpander"] { border-radius:0!important; border-color:var(--line)!important; }
+[data-testid="stForm"] { border:none; padding:0; }
+[data-testid="stAlert"] { border-radius:0; background:#FAF5F1; border-left:3px solid #9D6A38; }
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"] p { font-size:.85rem; }
+.empty-result { margin:25px 0 55px; border-top:5px solid var(--ink); padding-top:22px; }
+.empty-result h2 { font-size:2.5rem!important; line-height:1.12!important; max-width:480px; }
+.empty-result p { font-family:Georgia,serif; color:#555; font-size:18px; max-width:420px; margin-top:22px; }
+.result-lead { border-top:5px solid var(--ink); padding-top:17px; margin:8px 0 20px; }
+.result-lead h2 { font-size:1.7rem!important; margin:8px 0 18px; }
+.red-label { color:var(--red); font-size:12px; font-weight:800; }
+.headline-row { display:grid; grid-template-columns:24px 1fr 115px; gap:12px; padding:17px 0; border-top:1px solid var(--line); align-items:start; }
+.title-letter { color:var(--red); font-weight:800; font-size:14px; padding-top:3px; }
+.title-copy { font-family:Georgia,serif; font-size:18px; line-height:1.35; }
+.headline-figures { text-align:right; }
+.headline-figures strong,.headline-figures b { font-family:HeadlineNumbers,sans-serif; display:block; font-variant-numeric:tabular-nums; }
+.headline-figures strong { font-size:25px; line-height:1.1; font-weight:800; }
+.headline-figures b { font-size:15px; margin-top:12px; }
+.headline-figures span { display:block; font-size:10px; color:#666; margin-top:2px; }
+.action { border-left:5px solid var(--red); padding:3px 0 3px 18px; margin:23px 0 18px; }
+.action h3 { margin:0 0 7px; padding:0; font-size:1.35rem!important; }
+.action p { font-size:14px; margin:0; }
+footer { border-top:3px solid var(--ink); margin-top:50px; padding-top:15px; font-size:13px; font-weight:700; display:flex; justify-content:space-between; gap:20px; }
+footer span { font-size:11px; font-weight:400; color:#666; }
+@media (max-width:750px) {
+ .block-container { padding:1.5rem 1.1rem 2rem; }
+ .brand { font-size:31px; }
+ .edition { font-size:9px; letter-spacing:.7px; }
+ h1 { font-size:1.7rem!important; }
+ [data-testid="stTabs"] [data-baseweb="tab-list"] { gap:22px; }
+ .empty-result { margin:15px 0 25px; }
+ .empty-result h2 { font-size:2rem!important; }
+ .headline-row { grid-template-columns:18px 1fr 90px; gap:8px; }
+ .headline-figures strong { font-size:22px; }
+ footer { flex-direction:column; gap:5px; }
+}

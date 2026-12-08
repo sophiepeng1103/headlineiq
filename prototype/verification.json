@@ -1,0 +1,141 @@
+{
+  "scenario_max_absolute_errors": {
+    "main": 2.2737367544323206e-13,
+    "low_traffic": 1.7763568394002505e-15,
+    "high_traffic": 2.842170943040401e-14,
+    "smaller_pilots": 1.1368683772161603e-13,
+    "larger_pilots": 1.4210854715202004e-14,
+    "smaller_ctr_gaps": 2.2737367544323206e-13,
+    "larger_ctr_gaps": 2.2737367544323206e-13,
+    "lower_confidence": 2.2737367544323206e-13
+  },
+  "threshold_grid_max_absolute_errors": {
+    "distilbert": 5.684341886080802e-14,
+    "tfidf_ridge": 2.842170943040401e-14
+  },
+  "tuning_pairs": 12521,
+  "tuning_stories": 623,
+  "evaluation_pairs": 5325,
+  "evaluation_groups": 657,
+  "evaluation_stories": 268,
+  "live_models_available": [
+    "tfidf_ridge"
+  ],
+  "distilbert_live_verified": false,
+  "rules": [
+    {
+      "model": "distilbert",
+      "short_from": 0.55,
+      "publish_from": 0.7
+    },
+    {
+      "model": "tfidf_ridge",
+      "short_from": 0.55,
+      "publish_from": 0.7
+    }
+  ],
+  "main_results": [
+    {
+      "model": "distilbert",
+      "policy": "always_publish",
+      "mean_clicks": 124.34044830016155,
+      "clicks_per_1000": 12.434044830016155,
+      "click_regret": 10.00736156760016,
+      "best_headline_rate": 0.639269406392694,
+      "mean_test_impressions": 0.0,
+      "publish_share": 1.0,
+      "short_test_share": 0.0,
+      "full_test_share": 0.0
+    },
+    {
+      "model": "distilbert",
+      "policy": "always_short_test",
+      "mean_clicks": 125.88598548969946,
+      "clicks_per_1000": 12.588598548969946,
+      "click_regret": 8.461824378062252,
+      "best_headline_rate": 0.6930996260320782,
+      "mean_test_impressions": 1000.0,
+      "publish_share": 0.0,
+      "short_test_share": 1.0,
+      "full_test_share": 0.0
+    },
+    {
+      "model": "distilbert",
+      "policy": "always_full_test",
+      "mean_clicks": 124.77919262687644,
+      "clicks_per_1000": 12.477919262687644,
+      "click_regret": 9.568617240885253,
+      "best_headline_rate": 0.8003455081475291,
+      "mean_test_impressions": 4000.0,
+      "publish_share": 0.0,
+      "short_test_share": 0.0,
+      "full_test_share": 1.0
+    },
+    {
+      "model": "distilbert",
+      "policy": "tuned_rule",
+      "mean_clicks": 126.71375026000484,
+      "clicks_per_1000": 12.671375026000485,
+      "click_regret": 7.63405960775687,
+      "best_headline_rate": 0.7385982606235354,
+      "mean_test_impressions": 1623.0170810079487,
+      "publish_share": 0.23500640235800052,
+      "short_test_share": 0.4789857698533498,
+      "full_test_share": 0.2860078277886497
+    },
+    {
+      "model": "tfidf_ridge",
+      "policy": "always_publish",
+      "mean_clicks": 121.38704921875132,
+      "clicks_per_1000": 12.138704921875132,
+      "click_regret": 12.960760649010378,
+      "best_headline_rate": 0.608314609456162,
+      "mean_test_impressions": 0.0,
+      "publish_share": 1.0,
+      "short_test_share": 0.0,
+      "full_test_share": 0.0
+    },
+    {
+      "model": "tfidf_ridge",
+      "policy": "always_short_test",
+      "mean_clicks": 125.88598548969946,
+      "clicks_per_1000": 12.588598548969946,
+      "click_regret": 8.461824378062252,
+      "best_headline_rate": 0.6930996260320782,
+      "mean_test_impressions": 1000.0,
+      "publish_share": 0.0,
+      "short_test_share": 1.0,
+      "full_test_share": 0.0
+    },
+    {
+      "model": "tfidf_ridge",
+      "policy": "always_full_test",
+      "mean_clicks": 124.77919262687644,
+      "clicks_per_1000": 12.477919262687644,
+      "click_regret": 9.568617240885253,
+      "best_headline_rate": 0.8003455081475291,
+      "mean_test_impressions": 4000.0,
+      "publish_share": 0.0,
+      "short_test_share": 0.0,
+      "full_test_share": 1.0
+    },
+    {
+      "model": "tfidf_ridge",
+      "policy": "tuned_rule",
+      "mean_clicks": 126.010513127115,
+      "clicks_per_1000": 12.6010513127115,
+      "click_regret": 8.337296740646691,
+      "best_headline_rate": 0.7326101377337465,
+      "mean_test_impressions": 1829.6090937643446,
+      "publish_share": 0.14015607257616391,
+      "short_test_share": 0.5365888719769998,
+      "full_test_share": 0.3232550554468363
+    }
+  ],
+  "package_verification": {
+    "layout": "headlineiq/prototype/ with team files at repository root",
+    "tests": "31 passed in 28.56s",
+    "source_files_unchanged": true,
+    "base_commit": "ebed75b7e7c0f62361f5da70f7fb3c2042127699"
+  }
+}
